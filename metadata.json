@@ -1,0 +1,5 @@
+{
+  "name": "Lumina Image Generator",
+  "description": "A high-quality, free image generator powered by Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
